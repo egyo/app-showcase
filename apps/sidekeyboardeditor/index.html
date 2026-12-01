@@ -26,25 +26,28 @@
   </div></header>
   <main id="main" class="container">
     <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../../">アプリ一覧</a><span>/</span><a href="../../#macos">macOS</a><span>/</span>Side Keyboard Editor</nav>
-    <section class="showcase-intro" aria-labelledby="app-title">
-      <h1 id="app-title" class="page-title">Side Keyboard Editor</h1>
-      <p class="showcase-subject">SIDE-KEYBOARD のキーとノブを割り当てる</p>
-      <p class="lead">SDINNOVATION の SIDE-KEYBOARD を USB で接続して設定する Mac アプリです。16個のキーと3つのノブを画面で選び、作業に合わせたショートカットをキーボード本体に保存できます。</p>
-      <div class="hero-meta"><span class="status">開発中・非公開</span><span class="chip">macOS 14以降 · Apple Silicon</span></div>
+    <section class="app-hero showcase-intro" aria-labelledby="app-title">
+      <div class="showcase-copy">
+        <img class="app-icon" src="../../assets/catalog/sidekeyboardeditor-icon.png" alt="" width="72" height="72">
+        <h1 id="app-title" class="page-title">Side Keyboard Editor</h1>
+        <p class="showcase-subject">SIDE-KEYBOARD のキーとノブを割り当てる</p>
+        <p class="lead">SDINNOVATION の SIDE-KEYBOARD を USB で接続して設定する Mac アプリです。16個のキーと3つのノブを画面で選び、作業に合わせたショートカットをキーボード本体に保存できます。</p>
+        <div class="hero-meta"><span class="status">開発中・非公開</span><span class="chip">macOS 14以降 · Apple Silicon</span></div>
+      </div>
+      <figure class="showcase-preview" id="screen">
+        <a href="screen.jpg" aria-label="Side Keyboard Editor の画面を拡大"><img src="screen.jpg" alt="左に4×4のキーと3つのノブの操作、右に選んだキーの種類と修飾キーを表示する Side Keyboard Editor" width="1700" height="825" decoding="async"></a>
+        <figcaption>キーボードを Mac につないだときの編集画面です。機器の識別情報が写っている上部は省いています。画像を選ぶと拡大できます。</figcaption>
+      </figure>
     </section>
-    <figure class="showcase-preview" id="screen">
-      <a href="screen.jpg" aria-label="Side Keyboard Editor の画面を拡大"><img src="screen.jpg" alt="左に4×4のキーと3つのノブの操作、右に選んだキーの種類と修飾キーを表示する Side Keyboard Editor" width="1700" height="825" decoding="async"></a>
-      <figcaption>Side Keyboard Editor の実機接続時の編集画面。機器の識別情報がある上部を省いています。 画像を選ぶと拡大できます。</figcaption>
-    </figure>
     <div class="page-layout">
-      <nav class="side-panel" aria-label="ページ案内"><h2>このページ</h2><a href="#screen">画面を見る</a><a href="#features">主な機能</a><a href="#howto">基本の使い方</a><a href="#status">開発状況</a><a href="#data">データの扱い</a><a class="share-link" data-share="Side Keyboard Editor" href="https://x.com/intent/tweet">X で紹介する</a></nav>
+      <nav class="side-panel" aria-label="ページ案内"><h2>ページ内の目次</h2><a href="#screen">画面を見る</a><a href="#features">主な機能</a><a href="#howto">基本の使い方</a><a href="#status">開発状況</a><a href="#data">データの扱い</a><a class="share-link" data-share="Side Keyboard Editor" href="https://x.com/intent/tweet">X で紹介する</a></nav>
       <article class="article">
         <section id="features">
           <h2>主な機能</h2>
           <h3>キーとノブを画面で選ぶ</h3>
           <p>4×4のキーに加え、各ノブの押下・左回転・右回転を編集できます。1つのキーに修飾キーを組み合わせるほか、メディアキーを割り当てたり、入力を無効にしたりできます。</p>
           <h3>本体で使うプロファイルを選ぶ</h3>
-          <p>「本体プロファイル」を切り替えると、キーボードが使うプロファイルも変わります。対応機器は SDINNOVATION の SIDE-KEYBOARD（USB ID 0816:2475）です。</p>
+          <p>「本体プロファイル」を切り替えると、キーボードが使う割り当てが変わります。対応機器は SDINNOVATION の SIDE-KEYBOARD（USB ID 0816:2475）です。検証した個体には6つのプロファイルがありました。</p>
           <h3>保存前の割り当てを残す</h3>
           <p>書き込み前の割り当てを Mac にバックアップし、書き込み後に本体から読み直して編集内容と照合します。必要に応じて、接続中の個体とプロファイルに対応する直近のバックアップを復元できます。</p>
         </section>
@@ -58,7 +61,7 @@
         </section>
         <section id="status">
           <h2>開発状況</h2>
-          <p>1.0.0 の開発版を紹介しています。アプリ本体とソースコードは非公開で、一般向けの配布は行っていません。機能や画面は変わる場合があります。</p>
+          <p>現行バージョンは1.0.0（ビルド1）です。Apple Silicon 用はアクセス権のある利用者向けに配布しています。アプリ本体とソースコードの一般公開・配布は行っていません。</p>
         </section>
         <section id="data">
           <h2>データの扱い</h2>

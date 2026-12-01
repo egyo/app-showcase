@@ -24,23 +24,27 @@
         <div class="genesis-identity"><img class="app-icon genesis-icon" src="../../assets/expressgenesis-icon.png" alt="女の子の顔と光を描いた ExpressGenesis のアプリアイコン" width="72" height="72"><p class="eyebrow">macOS / Prompt Composer</p></div>
         <h1 id="app-title" class="page-title">ExpressGenesis</h1>
         <p class="genesis-tagline">描きたいイメージを、<br>伝わる言葉へ。</p>
-        <p class="lead">被写体も、画風も、仕上がりのサイズも。画像生成の希望をフォームにまとめ、ChatGPT に貼り付ける日本語プロンプトを作る Mac アプリです。</p>
+        <p class="lead">被写体、画風、完成サイズなどをフォームに入力すると、ChatGPT に貼り付けられる日本語のプロンプトを作れます。</p>
         <div class="hero-meta"><span class="chip">macOS 26 以降</span><span class="chip">Apple Silicon 専用</span><span class="status">開発中・非公開</span></div>
         <a class="genesis-jump" href="#howto">使い方を見る ↓</a>
       </div>
       <figure class="genesis-hero-image"><a href="creation-presets.png" aria-label="創作内容とプリセットの画面を大きく見る"><img src="creation-presets.png" alt="創作内容タブ。左に色付きの保存済みプリセット、右にディテールの入力欄と必ず守る条件の候補一覧" width="2080" height="1640" fetchpriority="high"></a><figcaption>よく使う条件は、色付きプリセットへ。<br>2026年10月25日提供の0.1.15の操作例です。画像をタップすると拡大できます。</figcaption></figure>
     </section>
     <div class="notice">アプリ本体・ソースコードは開発中・非公開で、一般向けの公開・配布は行っていません。このページでは開発中の機能と操作を紹介しています。</div>
-    <ol class="genesis-flow" aria-label="プロンプト作成の流れ"><li><span>01 / COMPOSE</span><strong>希望を整理する</strong><small>自由文と候補語で入力</small></li><li><span>02 / COPY</span><strong>プロンプトを作る</strong><small>文章を生成・自動コピー</small></li><li><span>03 / CREATE</span><strong>ChatGPT へ貼り付ける</strong><small>参考資料は別途添付</small></li></ol>
+    <ol class="genesis-flow" aria-label="プロンプト作成の流れ"><li><strong>希望を整理する</strong><small>文章を書いたり候補を選んだりします。</small></li><li><strong>プロンプトを作る</strong><small>アプリが文章を生成し、コピーします。</small></li><li><strong>ChatGPT に貼り付ける</strong><small>参考資料は ChatGPT で添付します。</small></li></ol>
     <div class="page-layout">
-      <nav class="side-panel" aria-label="ページ案内"><h2>このページ</h2><a href="#about">アプリの目的</a><a href="#features">主な機能</a><a href="#screens">実際の画面</a><a href="#workflow">利用風景</a><a href="#howto">基本の使い方</a><a href="#example">入力例</a><a href="#notes">利用前の確認</a><a href="#privacy">情報の扱い</a><a href="#status">開発状況・入手</a><p>希望を整理して、ChatGPT へ渡す文章をつくる。</p><a href="https://x.com/egyo" target="_blank" rel="noopener noreferrer">X の @egyo にお問い合わせ ↗</a><a class="share-link" data-share="ExpressGenesis" href="https://x.com/intent/tweet?text=%23ExpressGenesis%20https%3A%2F%2Fegyo.github.io%2Fapp-showcase%2Fapps%2Fexpressgenesis%2F" target="_blank" rel="noopener noreferrer">X でこのページを共有 ↗</a></nav>
+      <nav class="side-panel" aria-label="ページ案内"><h2>ページ内の目次</h2><a href="#about">アプリの目的</a><a href="#features">主な機能</a><a href="#screens">実際の画面</a><a href="#workflow">利用風景</a><a href="#howto">基本の使い方</a><a href="#example">入力例</a><a href="#notes">利用前の確認</a><a href="#privacy">情報の扱い</a><a href="#status">開発状況・入手</a><p>希望を整理して、ChatGPT へ渡す文章をつくる。</p><a href="https://x.com/egyo" target="_blank" rel="noopener noreferrer">X の @egyo にお問い合わせ ↗</a><a class="share-link" data-share="ExpressGenesis" href="https://x.com/intent/tweet?text=%23ExpressGenesis%20https%3A%2F%2Fegyo.github.io%2Fapp-showcase%2Fapps%2Fexpressgenesis%2F" target="_blank" rel="noopener noreferrer">X でこのページを共有 ↗</a></nav>
       <article class="article">
         <section id="about"><h2>思い描くことと、仕上げたい形を一緒に</h2><p>描いてほしい主役、参考画像から取り入れたい雰囲気、壁紙に使う完成サイズ。条件が増えるほど、依頼の文章を整えるのにも手間がかかります。ExpressGenesis は、その希望を項目ごとに整理して、一つの指示文にまとめるために作っています。</p><p>アプリ内で行うのは、入力内容の検証・文章の組み立て・コピーです。画像の生成・拡大・ZIP 作成は ChatGPT 側へ依頼します。画像・音楽・ZIP の読み込み・内容確認、自動添付、自動送信は行いません。</p></section>
         <section id="features"><h2>言葉を選ぶところから、コピーまで</h2>
           <h3>14項目で、描きたいことを具体的に</h3><p>用途、被写体・モチーフ、シーン、表情・動作、画風・質感、構図、光、色、被写体の細部、その他のディテール・別案、必ず守る条件、避けたいこと、任せる範囲、画像内の文字・配置を入力できます。すべてを埋める必要はありません。画像に入れたい正確な文言は専用欄にも指定できます。</p>
           <p>制作モードは「新規生成」と「リテイク（編集）」から選べます。リテイクでは変更点と保持点を入力し、編集元の画像をChatGPTへ添付するか、直前の採用画像を指定します。新規生成での入力はモードを戻すと復帰します。生成時の希望寸法は、納品する完成サイズと分けて指定します。</p>
-          <h3>説明付きの候補から、表現を探す</h3><p>創作内容の14項目に1,496の説明付き候補を収録しています。人物・壁紙・サムネイル制作を想定し、髪・顔・衣装・靴・小道具などを分類して選びやすく整理しています。スマホ・デスクトップ壁紙、成人女性、日常の休憩や自撮り、表情、縦構図なども選べます。同義語の統一と分類の見直しも行っています。「候補一覧」を開き、ボタンにマウスを合わせると説明を表示します。候補は入力欄の末尾へ追加し、文字を選択しているときはその部分を置き換えます。手入力での編集や、欄ごとの消去もできます。候補の文字サイズは13／15／17／20／24 ptから選べ、初期値は15 ptです。参考資料の候補にも同じ設定を適用します。</p>
-          <h3>参考資料の役割を、混ぜずに伝える</h3><p>参考画像・音楽（MP3/AAC）・それぞれを含む ZIP のファイル名と、参考にする点・維持する点・変更してよい点を記入します。名前は手入力かFinderからの1ファイルのドロップで指定し、ドロップ時はパスを除いた名前だけを入力します。「各資料から個別に制作」「組み合わせて一作品」「資料ごとの役割を分けて参照」を選べます。主役のモチーフと、構図や雰囲気の参考を分けて指定できます。「参考にする点」「維持する点」「変更してよい点」には各30候補があり、選択した文字の置き換え・追記・消去も使えます。</p>
+          <h3>説明付きの候補から、表現を探す</h3><p>創作内容の14項目に、64分類・1,588件の説明付き候補があります。人物・壁紙・サムネイル制作を想定し、髪・顔・衣装・靴・小道具などを分類して選びやすく整理しています。スマホ・デスクトップ壁紙、成人女性、日常の休憩や自撮り、表情、縦構図なども選べます。同義語の統一と分類の見直しも行っています。「候補一覧」は最初から開いています。「カテゴリへ移動」と左右のボタンで分類を切り替え、候補のボタンにポインタを合わせると説明を読めます。候補は入力欄の末尾へ追加し、文字を選択しているときはその部分を置き換えます。手入力での編集や、欄ごとの消去もできます。候補の文字サイズは13／15／17／20／24 ptから選べ、初期値は15 ptです。参考資料の候補にも同じ設定を適用します。</p>
+          <h3>Markdown を創作内容に読み込む</h3>
+          <p>ひな形に沿って書いた Markdown を読み込むと、新規生成の14項目へまとめて入力できます。</p>
+          <h3>候補ごとの仕上がりを比べる</h3>
+          <p>同じ項目に比べたい候補を追加し、「比較プロンプトをコピー」を選びます。制作先には、候補を一つずつ適用した画像をA5判のPDFにまとめ、ZIPで納品するよう依頼できます。PDFとZIPは依頼先で作成します。</p>
+          <h3>参考資料の役割を指定する</h3><p>参考画像・音楽（MP3/AAC）・それぞれを含む ZIP のファイル名と、参考にする点・維持する点・変更してよい点を記入します。名前は手入力かFinderからの1ファイルのドロップで指定し、ドロップ時はパスを除いた名前だけを入力します。「各資料から個別に制作」「組み合わせて一作品」「資料ごとの役割を分けて参照」を選べます。主役のモチーフと、構図や雰囲気の参考を分けて指定できます。「参考にする点」「維持する点」「変更してよい点」には各30候補があり、選択した文字の置き換え・追記・消去も使えます。</p>
           <h3>サイズと仕上げの希望も、同じ文章へ</h3><p>iPhone・iPad・Mac・YouTube サムネイル用の希望完成サイズや独自サイズを追加し、複数の出力先を指定できます。PNG／JPEG／HEIC／BMP（透過対応）／PSD／GIF（アニメーション）、縦横比の調整、拡大方針、原本を含めるかも選択できます。「生成原本サイズ」では生成時の寸法を保ち、拡大・縮小・切り抜き・余白追加・背景拡張を依頼しません。ZIP にまとめて納品する依頼を文章の末尾に添えます。</p>
           <h3>PSD の編集用データや、サムネイルの容量も指定</h3><p>PSD を選ぶと、背景・人物・小物・文字などを個別に編集できるレイヤーへ分ける指示を加えます。「YouTubeサムネイルを追加」は横3,840×縦2,160 px。容量上限は1ファイルごとの任意の整数 MB で、YouTube 用はパソコン向け50 MBが初期値です。モバイル向け2 MBや指定なしにも変更できます。</p><p>BMP・HEIC・PSD・GIF と YouTube 用を併用すると、選択形式の画像に加え、投稿用PNG/JPEGを依頼します。YouTube の容量上限は投稿用画像に適用します。PSD作成・圧縮・実容量の検査は生成先へ依頼する処理です。数値の出典は<a href="https://support.google.com/youtube/answer/72431?hl=ja&amp;co=GENIE.Platform%3DDesktop" target="_blank" rel="noopener noreferrer">YouTube公式ヘルプ</a>（2026年10月22日の確認記録）です。</p>
           <h3>よく使う条件をプリセットに</h3><p>創作内容の入力があるカテゴリだけを、全角8文字・半角16文字以内の名前と好きな色で保存できます。混在する名前は全角を2、半角を1として合計16までです。左側のボタンから確認して適用すると、保存してあるカテゴリだけを置き換えます。名前・色の編集、削除、並べ替えに対応し、保存に失敗しても編集画面に入力を残します。標準の「高画質化」「シルエット」は削除後に選んで復元できます。参考資料と出力設定は創作プリセットに含めません。</p>
@@ -54,7 +58,7 @@
         <section id="screens"><h2>参考資料と仕上げを、画面で確認</h2>
           <figure class="genesis-screen"><a href="reference-materials.png" aria-label="参考資料の指定画面を大きく見る"><img src="reference-materials.png" alt="参考資料タブ。ファイル名、種類、役割、参考にする点、維持する点、変更してよい点を手入力した例" width="2080" height="1640" loading="lazy" decoding="async"></a><figcaption><strong>資料ごとの役割を分けて伝える。</strong>ここで入力するのは名前と参照方法です。実ファイルはChatGPT側へ別途添付します。画像中のZIP名や種類は利用者の入力例で、アプリが中身を確認した結果ではありません。</figcaption></figure>
           <figure class="genesis-screen"><a href="output-finishing.png" aria-label="希望完成サイズと拡大方法の設定画面を大きく見る"><img src="output-finishing.png" alt="出力・仕上げタブ。iPhone 16 Pro用の希望寸法1809×3933 pxと、背景拡張・生成的補完・ランチョス補間を設定した例" width="2080" height="1640" loading="lazy" decoding="async"></a><figcaption><strong>完成サイズと、仕上げ方を指定する。</strong>作品に合わせて寸法や拡大方法を選べます。設定は保存されます。画面の数値は希望値で、アプリによる画像処理の実施や動作保証を表すものではありません。</figcaption></figure>
-          <p class="small-note">掲載3枚は2026年10月25日に開発者が提供した0.1.15（17）の実画面です。周囲のデスクトップを含まない提供PNGをそのまま掲載しています。撮影時の入力例であり、標準プリセットや初期状態の全項目を示すものではありません。候補一覧の表示件数は撮影時点の値です。本文の14項目1,496候補などは0.1.32（34）のREADMEに基づき、画像の撮影時点とは異なります。</p>
+          <p class="small-note">掲載3枚は2026年10月25日に開発者が提供した0.1.15（17）の実画面です。周囲のデスクトップを含まない提供PNGをそのまま掲載しています。撮影時の入力例であり、標準プリセットや初期状態の全項目を示すものではありません。候補一覧の表示件数は撮影時点の値です。本文の候補数は現行の0.1.38に基づきます。</p>
         </section>
         <section id="workflow"><h2>プロンプトを渡して、画像制作へ</h2>
           <p>子猫の浮世絵風イラストを依頼している利用風景です。右の ExpressGenesis で創作条件・作品数・完成形式を文章にまとめ、左の ChatGPT 側で画像制作を進めています。</p>
@@ -74,7 +78,7 @@
           <li><strong>画像の完成には、ChatGPT 側での操作が必要です。</strong>文章のコピー成功は、画像生成・拡大・ZIP 納品の完了を意味しません。生成後の画質・形式・実寸法・ZIP 内容は、受け取ったファイルで確認してください。</li>
         </ul></section>
         <section id="privacy"><h2>入力とクリップボードの扱い</h2><p>明示的に保存した創作プリセットと「出力・仕上げ」の設定、候補の文字サイズ、ウィンドウの位置・サイズ、Museの依頼IDはMac内に保存します。未保存の創作内容・参考資料の指定・生成文はメモリ内だけに保持し、終了すると破棄します。作業履歴や参考ファイル自体は保存しません。アプリから外部サービスへ自動送信する機能はありません。保存する設定にアプリ独自の暗号化は行いません。</p><p>生成した文章は macOS の一般クリップボードへ書き込みます。自動コピーをこのMac内に限定し、ユニバーサルクリップボードによる他のApple端末への転送を抑えます。終了時にコピー済み文章を消去する機能はありません。手動コピーや同じMac上の他アプリによる履歴・独自同期は、この制限の対象外です。</p><p>ChatGPTやMeta Museへ貼り付けて送信した文章と添付資料は、送信先のサービスや利用者の設定に従って扱われます。詳しくは<a href="../../privacy.html#expressgenesis">プライバシーポリシーの ExpressGenesis 節</a>をご覧ください。</p></section>
-        <section id="status"><h2>開発状況・入手について</h2><div class="callout"><p><strong>開発中・非公開です。アプリ本体とソースコードの一般公開・一般配布は行っていません。</strong>一般公開の時期・価格は未定です。機能や画面は変更される場合があります。</p></div><p>掲載内容は <time datetime="2026-11-14">2026年11月14日</time>に、0.1.32（34）のREADMEと照合しました。macOS 26 以降・Apple Silicon 専用で、アクセス権のある利用者向けに限定配布しています。</p><p class="small-note">開発 Mac（macOS 27.2・Apple Silicon）で文章組立や UI の検証記録があります。macOS 26 実機での動作と、生成先での画像生成・拡大品質・PSDのレイヤー分離・容量圧縮・完成寸法・ZIP 納品は継続確認の対象です。今回の紹介更新ではアプリや画像生成の試験を行っていません。</p></section>
+        <section id="status"><h2>開発状況・入手について</h2><div class="callout"><p><strong>開発中・非公開です。アプリ本体とソースコードの一般公開・一般配布は行っていません。</strong>一般公開の時期・価格は未定です。機能や画面は変更される場合があります。</p></div><p>掲載内容は <time datetime="2026-12-01">2026年12月1日</time>に、0.1.38（ビルド40）のREADMEと配布記録を照合しました。macOS 26 以降の Apple Silicon 専用で、アクセス権のある利用者向けに Apple 公証済みのバージョンを配布しています。</p><p class="small-note">開発 Mac（macOS 27.2・Apple Silicon）で文章組立や UI の検証記録があります。macOS 26 実機での動作と、生成先での画像生成・拡大品質・PSDのレイヤー分離・容量圧縮・完成寸法・ZIP 納品は継続確認の対象です。今回の紹介更新ではアプリや画像生成の試験を行っていません。</p></section>
       </article>
     </div>
   </main>

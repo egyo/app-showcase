@@ -13,7 +13,7 @@
   <script defer src="comparison.js"></script>
   <style>
     .app-hero.camera-feature { grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); gap: 32px; }
-    .camera-showcase { margin: 0; overflow: hidden; border-radius: 24px; background: #242824; }
+    .camera-showcase { margin: 0; overflow: hidden; border-radius: var(--radius); background: #242824; }
     .camera-showcase img { width: 100%; height: auto; }
     .camera-showcase figcaption { padding: 8px 16px 12px; color: #e0e4df; font-size: .8125rem; line-height: 1.6; }
     .camera-screens { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 24px 0 16px; }
@@ -66,11 +66,11 @@
   <main id="main" class="container">
     <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../../">アプリ一覧</a><span>/</span>iOS<span>/</span>egcamera</nav>
     <div class="app-hero camera-feature">
-      <div><p class="eyebrow">iOS / Camera</p><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/egcamera-icon-dark.png"><img src="../../assets/egcamera-icon.png" alt="egcamera の新しいアプリアイコン。明るい外観はシルバー、暗い外観はチャコール" width="96" height="96" style="border-radius:24px; margin-bottom:16px"></picture><h1 class="page-title">egcamera</h1><p class="lead">撮る前に色を選ぶ。仕上がりを楽しみながら、必要に応じて編集用の ProRAW も残せる写真専用の iPhone カメラです。</p><div class="hero-meta"><span class="chip">iPhone</span><span class="chip">写真・LUT</span><span class="status">開発中・非公開</span></div></div>
+      <div><picture class="app-identity"><source media="(prefers-color-scheme: dark)" srcset="../../assets/egcamera-icon-dark.png"><img class="app-icon" src="../../assets/egcamera-icon.png" alt="" width="72" height="72"></picture><h1 class="page-title">egcamera</h1><p class="lead">選んだ LUT をファインダーで確認しながら撮影できる iPhone カメラです。仕上げた HEIC に加え、設定に応じて編集用の ProRAW も残せます。</p><div class="hero-meta"><span class="chip">iPhone 16 Pro／16 Pro Max</span><span class="status">開発中・非公開</span></div></div>
       <figure class="camera-showcase"><img src="egcamera-showcase.png" alt="緑の葉と寺院を映す横画面とピンクのコスモスを映す縦画面を組み合わせた egcamera の紹介ビジュアル" width="1672" height="941" fetchpriority="high"><figcaption>2026年10月12日提供の画面写真をもとに AI で合成した紹介用ビジュアル。実際の撮影画面・LUT 設定は下の「基本的な使い方」で確認できます。</figcaption></figure>
     </div>
     <div class="page-layout">
-      <nav class="side-panel" aria-label="ページ案内"><h2>このページ</h2><a href="#about">アプリの目的</a><a href="#features">主な機能</a><a href="#controls">撮影画面の凡例</a><a href="#howto">使い方</a><a href="#samples">撮影サンプル比較</a><a href="#luts">LUT サンプル</a><a href="#status">開発状況</a><p>ご意見やお問い合わせは <a href="https://x.com/egyo" target="_blank" rel="noopener noreferrer">X の @egyo</a> へ。</p><a class="share-link" data-share="egcamera" href="https://x.com/intent/tweet?text=%23egcamera%20https%3A%2F%2Fegyo.github.io%2Fapp-showcase%2Fapps%2Fegcamera%2F" target="_blank" rel="noopener noreferrer">#egcamera で X に共有</a></nav>
+      <nav class="side-panel" aria-label="ページ案内"><h2>ページ内の目次</h2><a href="#about">アプリの目的</a><a href="#features">主な機能</a><a href="#controls">撮影画面の凡例</a><a href="#howto">使い方</a><a href="#samples">撮影サンプル比較</a><a href="#luts">LUT サンプル</a><a href="#status">開発状況</a><p>ご意見やお問い合わせは <a href="https://x.com/egyo" target="_blank" rel="noopener noreferrer">X の @egyo</a> へ。</p><a class="share-link" data-share="egcamera" href="https://x.com/intent/tweet?text=%23egcamera%20https%3A%2F%2Fegyo.github.io%2Fapp-showcase%2Fapps%2Fegcamera%2F" target="_blank" rel="noopener noreferrer">#egcamera で X に共有</a></nav>
       <article class="article">
         <section id="about">
           <h2>どんなアプリ？</h2>
@@ -198,7 +198,9 @@
         <section id="status">
           <h2>開発状況と対応範囲</h2>
           <div class="callout"><p><strong>現在は開発中で、一般公開・配布はしていません。</strong> iOS 26 以降の iPhone 16 Pro / 16 Pro Max が対象です。今後の機種や機能の対応は検証後に決めます。</p></div>
-          <p>2026年11月14日に、READMEと現行仕様の処理版「2026-11-08.3」を照合しました。Display P3 LUT、HEICのsRGB／Display P3・10bit選択、独立したLUT管理、露出基準値、鍵からのフォーカス保持に対応しています。Version / Build は0.1.0 / 1です。RAW撮影では対応する構成で、最初の撮影の露光完了後にAppleの処理待ちが続き、撮影・保存の枠に空きがある場合、追加押下で速度優先の2枚目を受け付けます。そのときはシャッター外周が緑になります。タイマー撮影は対象外です。</p>
+          <p>2026年12月1日に、READMEと現行仕様の処理版「2026-11-20.1」を照合しました。アプリのバージョンは0.1.0（ビルド1）です。Display P3 の LUT、HEIC の保存色空間（sRGB または Display P3、いずれも10bit）、独立した LUT 管理、露出補正の基準値、鍵からのフォーカス保持に対応しています。</p>
+          <p>RAW をオンにすると、各レンズで使える最大寸法の ProRAW をカメラに要求します。対応する構成では、1枚目の露光が終わり、カメラと原本保存に空きがあれば、処理中でももう一度シャッターを押せます。外周が緑のときは速度を優先し、通常色のときは画質と速度のバランスを優先します。どちらも RAW の要求寸法は同じです。タイマー撮影はこの追加撮影の対象外です。</p>
+          <p>受け取った原本は先に端末へ保存し、登録順に処理します。保留枚数に固定上限はありませんが、端末の空き容量が足りない場合などは新しい撮影を止めます。ファインダーは描画できる時点で最新の映像を選びます。</p>
           <p>過去の2026-10-12.1には、署名なし iOS Debug / Release のビルド成功とMacでの自動検証6,650件の記録がありますが、現在の処理版の試験結果とは区別しています。写真ライブラリへの追加は模擬処理による検証です。今回の紹介更新ではアプリのビルドや実機試験を行っていません。iPhoneでの色・画質・HDR・解像度・保存・長時間負荷、16 Pro Max、ロック中の撮影は個別の継続確認が必要です。</p>
           <p>利用者からは以前のバージョンで、iPhone 16 Proの基本撮影・LUT読み込み・DNG保存・カメラコントロール起動を確認したとの報告があります。10月9日の当時の輝度・LUT一覧・レンズフェード・近距離警告、10月10日の即時シャッターにも良好との報告があり、10月11日朝には長時間スリープ後の復帰問題が再現しなくなったとの報告を受けています。輝度の最大化はその後に廃止しています。条件や試行回数は未提示で、現在の全機能確認や復帰問題の恒久的解消を示すものではありません。</p>
           <p>「離れてください」は AF の状態とフォーカス点周辺の画像から近距離での合焦不足を推定する案内です。望遠では一度出た警告を、極端な接近で画像を判定できなくなっても、回復を確認するまで維持します。暗所・無地では案内が残ることがあります。現在の被写体距離を測る機能や、画像全域のピントを完全に判定する機能ではありません。警告中も撮影できます。</p>

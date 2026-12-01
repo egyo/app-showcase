@@ -1,32 +1,39 @@
 .showcase-intro {
-  padding-block: 32px;
-  border-bottom: 1px solid var(--line);
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+}
+
+.showcase-copy .app-icon {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 16px;
 }
 
 .showcase-subject {
-  margin: 16px 0 0;
+  margin: 12px 0 0;
   font-size: clamp(1.25rem, 2.4vw, 1.75rem);
-  font-weight: 650;
+  font-weight: 600;
   line-height: 1.4;
-  text-wrap: balance;
 }
 
 .showcase-preview {
-  width: min(100%, 960px);
-  margin: 32px auto 0;
+  width: 100%;
+  margin: 0;
 }
 
 .showcase-preview-compact {
-  width: min(100%, 560px);
+  width: min(100%, 280px);
+  justify-self: center;
 }
 
 .showcase-preview a {
   display: block;
+  border-radius: var(--radius);
 }
 
 .showcase-preview img {
   width: 100%;
-  border-radius: 8px;
+  border: 1px solid var(--line);
+  border-radius: inherit;
 }
 
 .showcase-preview figcaption {
@@ -34,4 +41,10 @@
   color: var(--muted);
   font-size: .875rem;
   text-wrap: pretty;
+}
+
+@media (max-width: 760px) {
+  .showcase-intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

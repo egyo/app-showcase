@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="毎日開く Web サイトを、Mac の専用ウインドウから使えるアプリです。設定した URL を起動時に開き、フォームへの入力やサイト内の画面切り替えもできます。開発中・非公開です。">
+  <meta name="description" content="よく使う Web サイトを専用ウインドウで開くアプリです。Mac では最大4サイトを登録でき、上部のボタンで切り替えます。フォームへの入力やサイト内の画面切り替えにも対応します。開発中・非公開です。">
   <title>egweb | egyo apps</title>
   <link rel="canonical" href="https://egyo.github.io/app-showcase/apps/egweb/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="egweb | よく使うサイトを専用ウインドウで開く">
-  <meta property="og:description" content="毎日開く Web サイトを、Mac の専用ウインドウから使えるアプリです。設定した URL を起動時に開き、フォームへの入力やサイト内の画面切り替えもできます。開発中・非公開です。">
+  <meta property="og:description" content="よく使う Web サイトを専用ウインドウで開くアプリです。Mac では最大4サイトを登録でき、上部のボタンで切り替えます。フォームへの入力やサイト内の画面切り替えにも対応します。開発中・非公開です。">
   <meta property="og:url" content="https://egyo.github.io/app-showcase/apps/egweb/">
   <meta property="og:image" content="https://egyo.github.io/app-showcase/apps/egweb/screen.jpg">
   <meta property="og:image:alt" content="egweb のウインドウに、作業を追加するフォームと外部リンクがあるサンプルサイトを表示した画面">
@@ -26,23 +26,26 @@
   </div></header>
   <main id="main" class="container">
     <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../../">アプリ一覧</a><span>/</span><a href="../../#macos">macOS</a><span>/</span>egweb</nav>
-    <section class="showcase-intro" aria-labelledby="app-title">
-      <h1 id="app-title" class="page-title">egweb</h1>
-      <p class="showcase-subject">よく使うサイトを専用ウインドウで開く</p>
-      <p class="lead">毎日開く Web サイトを、Mac の専用ウインドウから使えるアプリです。設定した URL を起動時に開き、フォームへの入力やサイト内の画面切り替えもできます。</p>
-      <div class="hero-meta"><span class="status">開発中・非公開</span><span class="chip">macOS 14以降 · Apple Silicon／Intel</span></div>
+    <section class="app-hero showcase-intro" aria-labelledby="app-title">
+      <div class="showcase-copy">
+        <img class="app-icon" src="../../assets/catalog/egweb-icon.png" alt="" width="72" height="72">
+        <h1 id="app-title" class="page-title">egweb</h1>
+        <p class="showcase-subject">よく使うサイトを専用ウインドウで開く</p>
+        <p class="lead">よく使う Web サイトを専用ウインドウで開くアプリです。Mac では最大4サイトを登録でき、上部のボタンで切り替えます。フォームへの入力やサイト内の画面切り替えにも対応します。</p>
+        <div class="hero-meta"><span class="status">開発中・非公開</span><span class="chip">macOS 14以降 · Apple Silicon／Intel</span></div>
+      </div>
+      <figure class="showcase-preview showcase-preview-compact" id="screen">
+        <a href="screen.jpg" aria-label="egweb の画面を拡大"><img src="screen.jpg" alt="egweb のウインドウに、作業を追加するフォームと外部リンクがあるサンプルサイトを表示した画面" width="1391" height="1700" decoding="async"></a>
+        <figcaption>egweb 1.3 の Mac 版で、作業を登録するサンプルサイトを開いた画面です。画像を選ぶと拡大できます。</figcaption>
+      </figure>
     </section>
-    <figure class="showcase-preview showcase-preview-compact" id="screen">
-      <a href="screen.jpg" aria-label="egweb の画面を拡大"><img src="screen.jpg" alt="egweb のウインドウに、作業を追加するフォームと外部リンクがあるサンプルサイトを表示した画面" width="1391" height="1700" decoding="async"></a>
-      <figcaption>egweb 1.3 の macOS 版。作業を追加できるサンプルサイトを表示しています。 画像を選ぶと拡大できます。</figcaption>
-    </figure>
     <div class="page-layout">
-      <nav class="side-panel" aria-label="ページ案内"><h2>このページ</h2><a href="#screen">画面を見る</a><a href="#features">主な機能</a><a href="#howto">基本の使い方</a><a href="#status">開発状況</a><a href="#data">データの扱い</a><a class="share-link" data-share="egweb" href="https://x.com/intent/tweet">X で紹介する</a></nav>
+      <nav class="side-panel" aria-label="ページ案内"><h2>ページ内の目次</h2><a href="#screen">画面を見る</a><a href="#features">主な機能</a><a href="#howto">基本の使い方</a><a href="#status">開発状況</a><a href="#data">データの扱い</a><a class="share-link" data-share="egweb" href="https://x.com/intent/tweet">X で紹介する</a></nav>
       <article class="article">
         <section id="features">
           <h2>主な機能</h2>
           <h3>いつものサイトを開く</h3>
-          <p>WebKit で設定した URL を開くと、サイト内のフォームや JavaScript による画面切り替えを使えます。Cookie の保存先は egweb 内のデータストアです。サイトによってはログイン状態を保持できます。</p>
+          <p>Mac 版は起動時に「サイト1」を開き、前回のディスプレイ、ウインドウの位置と大きさを復元します。Cookie は egweb の WebKit データストアに保存し、サイトによってはログイン状態を保てます。</p>
           <h3>リンクと文字の大きさを設定する</h3>
           <p>通常の Web リンクを開くブラウザは macOS 版の設定で選べます。拡大率は50〜200%で調整でき、ホスト名ごとに保存されます。</p>
           <h3>端末認証でログイン情報を入力する</h3>
@@ -52,18 +55,18 @@
           <h2>基本の使い方</h2>
           <ol>
             <li>egweb メニューの「設定」を開きます。<kbd>⌘</kbd>＋<kbd>,</kbd> でも開けます。</li>
-            <li>「サイト URL」に <code>https://</code> または <code>http://</code> から始まる URL を入力し、「サイトを保存」を選びます。</li>
+            <li>「表示するサイト」にボタン名と、<code>https://</code> または <code>http://</code> で始まる URL を最大4件入力し、「サイトを保存」を選びます。</li>
             <li>必要に応じて「リンクを開くブラウザ」を選びます。ページの更新は <kbd>⌘</kbd>＋<kbd>R</kbd>、拡大・縮小は「表示」メニューから操作できます。</li>
           </ol>
         </section>
         <section id="status">
           <h2>開発状況</h2>
-          <p>1.3（ビルド4） の開発版を紹介しています。アプリ本体とソースコードは非公開で、一般向けの配布は行っていません。機能や画面は変わる場合があります。</p>
-          <p>iPhone・iPad 向けの開発版もあります。このページの操作手順は macOS 版を対象にしています。</p>
+          <p>Mac 版の現行バージョンは1.7（ビルド8）です。画面例は1.3で撮影しました。アプリ本体とソースコードは非公開で、一般向けの配布は行っていません。</p>
+          <p>iOS／iPadOS 17以降の開発版では、サイトを1件登録できます。このページの操作手順は Mac 版のものです。</p>
         </section>
         <section id="data">
           <h2>データの扱い</h2>
-          <p>表示するサイトに接続し、Cookie は egweb の WebKit データストアに保存します。ログイン情報を保存する場合は、端末のキーチェーンを使います。</p>
+          <p>Mac 版では閲覧キャッシュを初期設定で3日ごとに削除します。設定で1日、7日、自動削除なしを選ぶことも、その場で削除することもできます。キャッシュを削除しても Cookie、サイトが保存したデータ、キーチェーンのログイン情報は残ります。</p>
           <a class="text-link" href="../../privacy.html#egweb">egweb のプライバシー情報</a>
         </section>
       </article>
