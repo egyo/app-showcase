@@ -1,6 +1,6 @@
 # egyo apps
 
-egcamera、eglut、egtency、egweight、egsplan、egview、egpamph、QuietBlack、StartMyMac、PairFinder、ExpressGenesis、CueletDrop、egxee、egweb、Musubi、Side Keyboard Editor、egstat を紹介する静的サイトです。GitHub Pages で `https://egyo.github.io/app-showcase/` に公開します。掲載アプリは開発中・非公開で、一般向けの配布は行っていません。
+egcamera、eglut、egtency、egweight、egsplan、egview、egpamph、QuietBlack、StartMyMac、PairFinder、ExpressGenesis、CueletDrop、egxee、egweb、Musubi、Side Keyboard Editor、egstat、egpense を紹介する静的サイトです。GitHub Pages で `https://egyo.github.io/app-showcase/` に公開します。掲載アプリは開発中・非公開で、一般向けの配布は行っていません。
 
 ## 更新方法
 
@@ -12,6 +12,15 @@ egcamera、eglut、egtency、egweight、egsplan、egview、egpamph、QuietBlack�
 サイトは HTML、CSS、少量の JavaScript のみで動作します。egtency ページには提供されたスクリーンショットをもとに生成した紹介画像と、操作説明のための実際のスクリーンショットを掲載しています。egweight ページには採用したアプリアイコンと画像生成によるUIデザイン案2枚を掲載し、実機スクリーンショットとは区別しています。ほかのアプリの画面写真を追加する際は画像を `assets/` に保存し、該当するアプリページに掲載してください。
 
 アプリ本体とそのソースコードはこの公開リポジトリに含めません。
+
+## egpense の掲載内容
+
+iOS 18以降の iPhone 向け試作版1.0（ビルド1）を掲載しています。支出の記録、テンプレート、月別集計、検索、CSV の取り込みとバックアップを紹介しています。
+
+- 紹介ページは `apps/egpense/index.html` です。
+- アプリアイコンは `assets/catalog/egpense-icon.png` にあります。
+- `apps/egpense/new-expense.jpg` と `apps/egpense/keypad.jpg` は、2026年12月1日に検証用データを表示した iPhone シミュレーターの画面です。開発ツールの操作パネルを除いて掲載しています。
+- 支出記録、レシート写真、バックアップの扱いは `privacy.html#egpense` に記載しています。
 
 ## 2026年12月1日の掲載内容とデザインの見直し
 
